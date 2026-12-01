@@ -31,3 +31,6 @@ JQUERY_ELIMINATION_PLAN.md
 # (uploaded to GitHub repo settings directly, not referenced from any committed file)
 docs/social-preview.png
 scripts/social-preview.mjs
+
+# Rule 9 (GLOBAL.AGENTS.md): Exclude PDFs from Git/Firebase (store in Google Drive)
+*.pdf
